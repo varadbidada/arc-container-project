@@ -1,0 +1,4 @@
+adaptive_container
+memory_log.csv
+*.o
+__pycache__/
